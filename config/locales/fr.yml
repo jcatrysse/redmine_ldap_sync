@@ -105,3 +105,5 @@
       must_have_ldap_attribute: "%{field} doit avoir un attribut LDAP pour être synchronisé"
       invalid_expression: "contient une expression non valide: %{error_message}"
       invalid_regexp: "contient une expression régulière non valide: %{error_message}"
+  field_bind_user: Utilisateur de connexion (bind)
+  field_bind_password: Mot de passe de connexion (bind)

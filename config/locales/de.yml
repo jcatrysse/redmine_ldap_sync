@@ -105,3 +105,6 @@ de:
       must_have_ldap_attribute: "%{value} must have an LDAP attribute for it to be synchronized"
       invalid_expression: "contains an invalid expression: %{error_message}"
       invalid_regexp: "contains an invalid regular expression: %{error_message}"
+  label_dynamic_groups: Dynamische Gruppen
+  field_bind_user: Bind-Benutzer
+  field_bind_password: Bind-Passwort
