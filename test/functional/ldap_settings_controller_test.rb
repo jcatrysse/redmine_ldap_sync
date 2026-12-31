@@ -38,6 +38,17 @@ class LdapSettingsControllerTest < ActionController::TestCase
     assert_select "td", :text => '127.0.0.1', :count => 1
   end
 
+  def test_titles_should_name_the_page
+    get :index
+    assert_select "h2", :text => 'LDAP servers'
+    assert_select "head title", :text => 'LDAP servers - Redmine'
+
+    get :edit, params: { id: @auth_source.id }
+    assert_select "h2", :text => 'LDAP servers » LDAP test server'
+    assert_select "h2 a[href=?]", ldap_settings_path, :text => 'LDAP servers'
+    assert_select "head title", :text => 'LDAP test server - LDAP servers - Redmine'
+  end
+
   def test_should_get_base_settings_js
     get :base_settings, :format => 'js'
     assert_response :success
